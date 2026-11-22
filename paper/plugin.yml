@@ -1,5 +1,5 @@
 name: peyajAuth
-version: '1.7.3'
+version: '1.8.0'
 main: me.peyaj.peyajauth.PeyajAuth
 api-version: '1.21'
 folia-supported: true

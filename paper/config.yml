@@ -72,6 +72,16 @@ login-timeout: 60
 # Timeout for new players to register
 register-timeout: 120
 
+# Live authentication timeout countdown bar (shown while unauthenticated when timeout > 0)
+countdown:
+  enabled: true
+  # Display mode: 'bossbar' or 'actionbar'
+  mode: "bossbar"
+  # BossBar color: RED, YELLOW, GREEN, BLUE, PINK, PURPLE, WHITE
+  color: "YELLOW"
+  # Format displayed to unauthenticated players ({seconds} = remaining seconds)
+  format: "<yellow>Please authenticate within <gold><bold>{seconds}s</bold></gold></yellow>"
+
 # Password rules configuration
 password:
   minimum-length: 8

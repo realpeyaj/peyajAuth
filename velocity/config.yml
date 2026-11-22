@@ -8,6 +8,16 @@ general:
 # Timeout in seconds to complete authentication before being kicked
 login-timeout: 60
 
+# Live authentication timeout countdown bar (shown while unauthenticated when login-timeout > 0)
+countdown:
+  enabled: true
+  # Display mode: 'bossbar' or 'actionbar'
+  mode: "bossbar"
+  # BossBar color: RED, YELLOW, GREEN, BLUE, PINK, PURPLE, WHITE
+  color: "YELLOW"
+  # Format displayed to unauthenticated players ({seconds} = remaining seconds)
+  format: "<yellow>Please authenticate within <gold><bold>{seconds}s</bold></gold></yellow>"
+
 # Captcha verification settings for cracked players joining the proxy
 captcha:
   enabled: false
@@ -143,4 +153,14 @@ database-backups:
   interval-hours: 24
   # Maximum number of backup files to keep (oldest are deleted automatically)
   retention-limit: 7
+
+# SMTP configuration for recovery and verification emails
+email:
+  enabled: false
+  host: "smtp.gmail.com"
+  port: 587
+  username: "your-email@gmail.com"
+  password: "your-app-password"
+  ssl: false # Set to true if using port 465 (SSL), false for port 587 (STARTTLS)
+  from-name: "peyajAuth Verification"
 
