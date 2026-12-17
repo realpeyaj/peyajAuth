@@ -13,6 +13,8 @@ auth:
   success-login: "<green>You have successfully logged in!</green>"
   success-logout: "<green>You have logged out. Re-authenticate to play.</green>"
   success-change-password: "<green>Your password has been changed successfully!</green>"
+  success-set-password: "<green>Your password has been set successfully!</green>"
+  password-already-set: "<red>You already have a password set! Use <gold>/changepassword <oldPassword> <newPassword></gold> to change it.</red>"
   not-registered: "<red>Your account is not registered yet!</red>"
   incorrect-password: "<red>Incorrect password! Please try again.</red>"
   password-mismatch: "<red>The passwords do not match!</red>"
@@ -26,6 +28,12 @@ auth:
   disallowed-username: "<red>Your username contains disallowed characters or banned patterns.</red>"
   already-online: "<red>A player with this username is already playing on this server!</red>"
   password-changed-admin: "<yellow>Your password has been changed by an administrator.</yellow>"
+  unregister-confirm-prompt: "<yellow>Account deletion requested! Type <gold>/unregister confirm <password></gold> within 60s to confirm, or <gold>/unregister cancel</gold> to abort.</yellow>"
+  unregister-confirm-prompt-2fa: "<yellow>Account deletion requested! Type <gold>/unregister confirm <password|6-digit 2FA code></gold> within 60s to confirm, or <gold>/unregister cancel</gold> to abort.</yellow>"
+  unregister-cancelled: "<green>Account deletion request cancelled.</green>"
+  unregister-no-pending: "<red>You do not have a pending account deletion request. Type <gold>/unregister</gold> first.</red>"
+  unregister-expired: "<red>Your account deletion request has expired. Type <gold>/unregister</gold> to start again.</red>"
+  unregister-invalid-credential: "<red>Incorrect password or 2FA code! Please try again.</red>"
 
 captcha:
   gui-title: "Click the target item: <green>{target}</green>"
@@ -53,6 +61,7 @@ admin:
   player-not-found: "<red>Player {player} was not found.</red>"
   force-login-success: "<green>Successfully forced player {player} to log in.</green>"
   force-logout-success: "<green>Successfully forced player {player} to log out.</green>"
+  premium-no-logout: "<red>Cannot force logout a verified premium player.</red>"
   unregister-success: "<green>Successfully unregistered player {player}.</green>"
   change-password-success: "<green>Successfully changed password for player {player}.</green>"
   set-premium-success: "<green>Successfully set {player} auth mode to PREMIUM.</green>"
@@ -88,6 +97,7 @@ email:
 
 twofactor:
   already-enabled: "<red>Two-Factor Authentication is already enabled on your account!</red>"
+  disabled-globally: "<red>Two-Factor Authentication is currently disabled on this server.</red>"
   not-enabled: "<red>Two-Factor Authentication is not enabled on your account!</red>"
   setup-intro: "<yellow>Setting up Google Authenticator (2FA):</yellow>"
   setup-key: "<yellow>Your secret key: <gold>{key}</gold></yellow>"

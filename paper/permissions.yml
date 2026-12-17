@@ -13,6 +13,9 @@ permissions:
   peyajauth.changepassword:
     description: Allows the player to change their password.
     default: true
+  peyajauth.setpassword:
+    description: Allows an authenticated player without a password to set one.
+    default: true
   peyajauth.admin:
     description: Gives access to all administrative commands.
     default: op

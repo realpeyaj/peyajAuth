@@ -154,6 +154,11 @@ database-backups:
   # Maximum number of backup files to keep (oldest are deleted automatically)
   retention-limit: 7
 
+# Two-Factor Authentication (Google Authenticator / TOTP) settings
+two-factor:
+  # Set to false to disable 2FA setup and login verification globally
+  enabled: true
+
 # SMTP configuration for recovery and verification emails
 email:
   enabled: false

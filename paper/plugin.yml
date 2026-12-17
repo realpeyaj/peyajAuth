@@ -1,5 +1,5 @@
 name: peyajAuth
-version: '1.8.3-hotfix'
+version: '1.9.0'
 main: me.peyaj.peyajauth.PeyajAuth
 api-version: '1.21'
 folia-supported: true
@@ -30,9 +30,14 @@ commands:
     description: Change your password
     usage: /changepassword <oldPassword> <newPassword>
     permission: peyajauth.changepassword
+  setpassword:
+    description: Set an initial password for your account
+    usage: /setpassword <password> <confirmPassword>
+    permission: peyajauth.setpassword
+    aliases: [setpass]
   unregister:
-    description: Delete your account
-    usage: /unregister <password>
+    description: Delete your account (two-step confirmation)
+    usage: /unregister [confirm <password|2fa-code>|cancel]
     permission: peyajauth.register
   captcha:
     description: Solve a captcha challenge
@@ -62,6 +67,9 @@ permissions:
     default: true
   peyajauth.changepassword:
     description: Allows the player to change their password.
+    default: true
+  peyajauth.setpassword:
+    description: Allows an authenticated player without a password to set one.
     default: true
   peyajauth.admin:
     description: Gives access to all administrative commands.
