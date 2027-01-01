@@ -35,8 +35,29 @@ dialog:
   show-disconnect-button: true
   # Suppress periodic chat and title reminders while Dialog UI is open
   suppress-chat-reminders: true
-  # Password input field width in pixels
+  # Password input field width in pixels (80-400)
   input-width: 200
+  # Number of action button columns (1-4)
+  columns: 2
+  # Customizable MiniMessage text for Login & Register dialogs ({player} supported in titles and body lines)
+  login:
+    title: "<gold><bold>peyajAuth — Login</bold></gold>"
+    body:
+      - "<yellow>Welcome back, {player}!</yellow>"
+      - "<white>Please enter your password below to log into your account.</white>"
+    password-label: "<gray>Password</gray>"
+    submit-button: "<green><bold>Login</bold></green>"
+  register:
+    title: "<gold><bold>peyajAuth — Register</bold></gold>"
+    body:
+      - "<yellow>Welcome to the server, {player}!</yellow>"
+      - "<white>Please choose a password and confirm it below to register:</white>"
+    password-label: "<gray>Password</gray>"
+    confirm-label: "<gray>Confirm Password</gray>"
+    submit-button: "<green><bold>Register</bold></green>"
+  buttons:
+    cancel: "<red>Cancel</red>"
+    disconnect: "<red>Disconnect</red>"
 
 # Visual screen titles displayed during authentication
 titles:

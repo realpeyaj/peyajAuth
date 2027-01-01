@@ -78,6 +78,7 @@
 | `/2fa <setup\|confirm\|verify\|disable>` | Manage Google Authenticator / TOTP 2FA | Player |
 | `/email <show\|add\|change\|remove\|confirm>` | Manage recovery email | Player |
 | `/auth status` | Check database, Mojang API, and active hooks | Admin |
+| `/auth whitelist <add\|remove> <player> [online\|offline]` | Manage `whitelist.json` with online/offline UUIDs live | Admin |
 | `/auth <force\|logout\|unregister\|changepassword> <player>` | Manage player sessions and passwords | Admin |
 | `/auth <premium\|cracked\|info\|alts\|history> <player>` | Inspect and switch account auth modes | Admin |
 | `/auth <gui\|setspawn\|spawn\|backup\|import\|reload>` | Admin GUI, spawn, backups, AuthMe import, reload | Admin |

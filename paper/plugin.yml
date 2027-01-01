@@ -1,5 +1,5 @@
 name: peyajAuth
-version: '1.9.2-hotfix'
+version: '1.9.4'
 main: me.peyaj.peyajauth.PeyajAuth
 api-version: '1.21'
 folia-supported: true
@@ -30,6 +30,7 @@ commands:
     description: Change your password
     usage: /changepassword <oldPassword> <newPassword>
     permission: peyajauth.changepassword
+    aliases: [cp, passwd]
   setpassword:
     description: Set an initial password for your account
     usage: /setpassword <password> <confirmPassword>
